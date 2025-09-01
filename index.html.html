@@ -1,0 +1,1090 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NABO Capital - Daily Market Wrap - September 1, 2025</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #0a0e1a;
+            color: #e4e6eb;
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(10, 14, 26, 0.95);
+            backdrop-filter: blur(20px);
+            z-index: 1000;
+            padding: 1rem 2rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .nav-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .logo-circle {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, #00d4ff, #0099ff);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 24px;
+            color: white;
+            box-shadow: 0 0 30px rgba(0, 212, 255, 0.5);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: #e4e6eb;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            position: relative;
+            padding: 0.5rem 0;
+        }
+
+        .nav-links a:hover {
+            color: #00d4ff;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: linear-gradient(90deg, #00d4ff, #0099ff);
+            transition: width 0.3s ease;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: radial-gradient(ellipse at center, rgba(0, 212, 255, 0.1) 0%, transparent 70%),
+                        linear-gradient(180deg, #0a0e1a 0%, #1a1f2e 100%);
+            position: relative;
+            overflow: hidden;
+            padding-top: 70px;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            width: 200%;
+            height: 200%;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800"><g fill="none" stroke="%2300d4ff" stroke-width="0.5" opacity="0.1"><path d="M0,400 Q300,300 600,400 T1200,400"/><path d="M0,300 Q300,200 600,300 T1200,300"/><path d="M0,500 Q300,400 600,500 T1200,500"/></g></svg>');
+            animation: wave 20s linear infinite;
+            opacity: 0.3;
+        }
+
+        @keyframes wave {
+            0% { transform: translateX(-50%) translateY(-50%); }
+            100% { transform: translateX(0) translateY(-50%); }
+        }
+
+        .hero-content {
+            text-align: center;
+            z-index: 1;
+            max-width: 1200px;
+            padding: 2rem;
+        }
+
+        .hero h1 {
+            font-size: clamp(3rem, 8vw, 6rem);
+            font-weight: 900;
+            background: linear-gradient(135deg, #00d4ff, #0099ff, #00d4ff);
+            background-size: 200% 200%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: gradient 4s ease infinite;
+            margin-bottom: 1rem;
+            line-height: 1.1;
+        }
+
+        @keyframes gradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .hero-subtitle {
+            font-size: 1.5rem;
+            color: #a8afc7;
+            margin-bottom: 2rem;
+        }
+
+        .date-badge {
+            display: inline-block;
+            padding: 0.75rem 2rem;
+            background: rgba(0, 212, 255, 0.1);
+            border: 1px solid rgba(0, 212, 255, 0.3);
+            border-radius: 50px;
+            font-size: 1.1rem;
+            color: #00d4ff;
+            margin-bottom: 3rem;
+            backdrop-filter: blur(10px);
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); box-shadow: 0 0 20px rgba(0, 212, 255, 0.3); }
+            50% { transform: scale(1.05); box-shadow: 0 0 40px rgba(0, 212, 255, 0.5); }
+        }
+
+        /* Section Styles */
+        .section {
+            padding: 5rem 2rem;
+            max-width: 1400px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .section-title {
+            font-size: 3rem;
+            font-weight: 800;
+            margin-bottom: 3rem;
+            text-align: center;
+            background: linear-gradient(135deg, #ffffff, #00d4ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            position: relative;
+            display: inline-block;
+            width: 100%;
+        }
+
+        /* Executive Brief */
+        .executive-brief {
+            background: linear-gradient(135deg, rgba(0, 212, 255, 0.05) 0%, transparent 50%);
+            border-radius: 30px;
+            padding: 3rem;
+            margin-bottom: 3rem;
+            border: 1px solid rgba(0, 212, 255, 0.2);
+            backdrop-filter: blur(10px);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .executive-brief::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle, rgba(0, 212, 255, 0.1) 0%, transparent 70%);
+            animation: rotate 20s linear infinite;
+        }
+
+        @keyframes rotate {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .executive-brief p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #e4e6eb;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Portfolio Table */
+        .portfolio-table {
+            background: rgba(26, 31, 46, 0.6);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+            border: 1px solid rgba(0, 212, 255, 0.2);
+            margin-bottom: 3rem;
+        }
+
+        .table-container {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 1.2rem;
+            text-align: left;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        th {
+            background: rgba(0, 212, 255, 0.1);
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+            color: #00d4ff;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        tr {
+            transition: all 0.3s ease;
+        }
+
+        tr:hover {
+            background: rgba(0, 212, 255, 0.05);
+            transform: translateX(5px);
+        }
+
+        .portfolio-name {
+            font-weight: 600;
+            color: #ffffff;
+        }
+
+        .return-positive {
+            color: #00ff88;
+            font-weight: 600;
+        }
+
+        .return-negative {
+            color: #ff4444;
+            font-weight: 600;
+        }
+
+        .return-warning {
+            color: #ff9500;
+            font-weight: 600;
+        }
+
+        .action-status {
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: inline-block;
+            position: relative;
+        }
+        
+        .status-cell {
+            text-align: center;
+        }
+
+        .status-pending {
+            background: radial-gradient(circle, #ffaa00, #ff6600);
+            box-shadow: 0 0 20px rgba(255, 170, 0, 0.5);
+            animation: statusPulse 2s ease-in-out infinite;
+        }
+
+        .status-complete {
+            background: radial-gradient(circle, #00ff88, #00cc66);
+            box-shadow: 0 0 20px rgba(0, 255, 136, 0.5);
+        }
+
+        @keyframes statusPulse {
+            0%, 100% { transform: scale(1); opacity: 1; }
+            50% { transform: scale(1.1); opacity: 0.8; }
+        }
+
+        /* Market Cards */
+        .market-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .market-card {
+            background: linear-gradient(135deg, rgba(26, 31, 46, 0.8) 0%, rgba(26, 31, 46, 0.4) 100%);
+            border-radius: 20px;
+            padding: 2rem;
+            border: 1px solid rgba(0, 212, 255, 0.2);
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .market-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0, 212, 255, 0.2);
+            border-color: rgba(0, 212, 255, 0.4);
+        }
+
+        .market-card::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(0, 212, 255, 0.05) 0%, transparent 70%);
+            transition: all 0.5s ease;
+        }
+
+        .market-card:hover::before {
+            transform: rotate(45deg);
+        }
+
+        .market-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: #00d4ff;
+            position: relative;
+            z-index: 1;
+        }
+
+        .market-card p {
+            line-height: 1.8;
+            color: #e4e6eb;
+            position: relative;
+            z-index: 1;
+            flex-grow: 1;
+        }
+
+        /* Recommendations */
+        .recommendations {
+            background: linear-gradient(135deg, rgba(0, 153, 255, 0.1) 0%, transparent 50%);
+            border-radius: 20px;
+            padding: 2rem;
+            margin-top: 2rem;
+            border: 1px solid rgba(0, 153, 255, 0.3);
+        }
+
+        .recommendations h4 {
+            color: #0099ff;
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+        }
+
+        .recommendations ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .recommendations li {
+            padding: 0.75rem 0;
+            padding-left: 2rem;
+            position: relative;
+            transition: all 0.3s ease;
+        }
+
+        .recommendations li:hover {
+            transform: translateX(10px);
+            color: #00d4ff;
+        }
+
+        .recommendations li::before {
+            content: '▸';
+            position: absolute;
+            left: 0;
+            color: #00d4ff;
+            font-size: 1.2rem;
+            transition: all 0.3s ease;
+        }
+
+        .recommendations li:hover::before {
+            transform: translateX(5px);
+        }
+
+        /* Events Timeline */
+        .timeline {
+            position: relative;
+            padding: 2rem 0;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: linear-gradient(180deg, #00d4ff 0%, #0099ff 100%);
+            transform: translateX(-50%);
+        }
+
+        .timeline-item {
+            position: relative;
+            margin: 2rem 0;
+            padding: 2rem;
+            background: rgba(26, 31, 46, 0.6);
+            border-radius: 15px;
+            border: 1px solid rgba(0, 212, 255, 0.2);
+            width: calc(50% - 3rem);
+            transition: all 0.3s ease;
+        }
+
+        .timeline-item:hover {
+            transform: scale(1.02);
+            box-shadow: 0 10px 30px rgba(0, 212, 255, 0.2);
+        }
+
+        .timeline-item:nth-child(odd) {
+            margin-left: auto;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            background: radial-gradient(circle, #00d4ff, #0099ff);
+            border-radius: 50%;
+            top: 50%;
+            transform: translateY(-50%);
+            box-shadow: 0 0 20px rgba(0, 212, 255, 0.5);
+        }
+
+        .timeline-item:nth-child(odd)::before {
+            left: -3rem;
+        }
+
+        .timeline-item:nth-child(even)::before {
+            right: -3rem;
+        }
+        
+        .timeline-item ul {
+            list-style: none;
+            padding-left: 1rem;
+        }
+        
+        .timeline-item li {
+            position: relative;
+            padding-left: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .timeline-item li::before {
+            content: '•';
+            position: absolute;
+            left: 0;
+            color: #00d4ff;
+            font-size: 1.2rem;
+            line-height: 1.6;
+        }
+
+        .timeline-title {
+            font-size: 1.2rem;
+            color: #00d4ff;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+
+        /* Footer */
+        footer {
+            background: rgba(10, 14, 26, 0.95);
+            padding: 3rem 2rem;
+            text-align: center;
+            border-top: 1px solid rgba(0, 212, 255, 0.2);
+            margin-top: 5rem;
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            color: #a8afc7;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: #00d4ff;
+        }
+
+        /* Special Effects for Key Numbers */
+        .key-stat {
+            display: inline-block;
+            font-size: 1.1em;
+            font-weight: bold;
+            background: linear-gradient(135deg, #00d4ff, #00ff88);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: statGlow 3s ease-in-out infinite;
+        }
+
+        @keyframes statGlow {
+            0%, 100% { filter: brightness(1); }
+            50% { filter: brightness(1.2); }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            
+            .hero h1 {
+                font-size: 3rem;
+            }
+            
+            .timeline-item {
+                width: 100%;
+                margin-left: 0 !important;
+                padding-left: 3rem;
+            }
+            
+            .timeline::before {
+                left: 1rem;
+            }
+            
+            .timeline-item::before {
+                left: -0.6rem !important;
+                right: auto !important;
+            }
+            
+            table {
+                font-size: 0.85rem;
+            }
+            
+            th, td {
+                padding: 0.75rem;
+            }
+        }
+
+        /* Scroll Animations */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.6s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Loading Animation */
+        .loader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: #0a0e1a;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 9999;
+            transition: opacity 0.5s ease;
+        }
+
+        .loader-circle {
+            width: 60px;
+            height: 60px;
+            border: 3px solid rgba(0, 212, 255, 0.3);
+            border-top-color: #00d4ff;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+    <!-- Loader -->
+    <div class="loader" id="loader">
+        <div class="loader-circle"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-content">
+            <div class="logo">
+                <div class="logo-circle">N</div>
+                <span style="font-size: 1.5rem; font-weight: bold;">NABO CAPITAL</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#overview">Overview</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#markets">Markets</a></li>
+                <li><a href="#events">Events</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="hero">
+        <div class="hero-content">
+            <h1>Daily Market Wrap</h1>
+            <p class="hero-subtitle">INVESTING WITH PURPOSE</p>
+            <div class="date-badge">1st September 2025</div>
+        </div>
+    </div>
+
+    <!-- Executive Brief -->
+    <section class="section fade-in" id="overview">
+        <h2 class="section-title">Executive Brief</h2>
+        <div class="executive-brief">
+            <p>
+                Global markets enter September with cautious optimism as Federal Reserve Chair Jerome Powell's dovish pivot signals potential rate cuts, with markets pricing in an 84-85% probability of a 25-basis point cut, though seasonal headwinds present challenges. China's manufacturing PMI surprise to 50.5 lifted tech stocks dramatically, while energy markets face oversupply concerns with the IEA forecasting a 2 million barrel per day surplus in Q4 2025. African markets show mixed dynamics as China's Baosteel expands steel investments across the region while Egypt's GDP accelerated to 4.5% despite losing $2.99 billion in Suez Canal revenues from Red Sea disruptions, and South Africa suspended postal services to the US following Trump's tariff policies. Kenya faces fiscal pressures with domestic borrowing surging 3.24 times above target to crowd out private sector credit, while inflation rose to 4.5% and export earnings dropped for the first time in six years due to declining tea sales, though coffee earnings surged 83.68% and the central bank maintains room for monetary easing.
+            </p>
+        </div>
+    </section>
+
+    <!-- Portfolio Performance -->
+    <section class="section fade-in" id="portfolio">
+        <h2 class="section-title">Key Portfolio Returns</h2>
+        <div class="portfolio-table">
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Portfolio</th>
+                            <th>YTD Return (01.09.25)</th>
+                            <th>Target Return</th>
+                            <th>Key Actions</th>
+                            <th style="text-align: center;">Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="portfolio-name">MMFKES</td>
+                            <td class="return-warning">12.67%</td>
+                            <td>13.10%</td>
+                            <td>Source for short term bonds in the secondary market.</td>
+                            <td class="status-cell"><span class="action-status status-pending"></span></td>
+                        </tr>
+                        <tr>
+                            <td class="portfolio-name">MMFUSD</td>
+                            <td class="return-warning">5.63%</td>
+                            <td>6.50%</td>
+                            <td>Expanding bank coverage and negotiating for better USD Fixed deposit rates from 4.3% to at least 4.5%. For compliance, we are awaiting maturity of the existing CP's to regularize. Currently, we have negotiated for a 4.5% roll over rate for maturing placements.</td>
+                            <td class="status-cell"><span class="action-status status-pending"></span></td>
+                        </tr>
+                        <tr>
+                            <td class="portfolio-name">FIFKES</td>
+                            <td class="return-negative">12.66%</td>
+                            <td>15.00%</td>
+                            <td>Sell lower-yielding FXD bonds and pay the proceeds to MMFKES. Jafari CPs. Participate in the upcoming August tap-sale.</td>
+                            <td class="status-cell"><span class="action-status status-pending"></span></td>
+                        </tr>
+                        <tr>
+                            <td class="portfolio-name">FIFUSD</td>
+                            <td class="return-warning">7.24%</td>
+                            <td>8.00%</td>
+                            <td>Renegotiate fixed deposits to higher yields to fetch at least 4.50%.</td>
+                            <td class="status-cell"><span class="action-status status-pending"></span></td>
+                        </tr>
+                        <tr>
+                            <td class="portfolio-name">BF</td>
+                            <td class="return-positive">29.03%</td>
+                            <td>18.00%</td>
+                            <td>We are exploring repurposing the BF to unlock asset allocation and in turn return potential.</td>
+                            <td class="status-cell"><span class="action-status status-pending"></span></td>
+                        </tr>
+                        <tr>
+                            <td class="portfolio-name">EF</td>
+                            <td class="return-positive">25.16%</td>
+                            <td>20.00%</td>
+                            <td>Closely monitor the stocks in the portfolio for rebalancing.</td>
+                            <td class="status-cell"><span class="action-status status-pending"></span></td>
+                        </tr>
+                        <tr>
+                            <td class="portfolio-name">NIF</td>
+                            <td class="return-positive">19.02%</td>
+                            <td>17.00%</td>
+                            <td>Allocating available cash and call deposits to Fixed Deposits, and negotiate for better rates. Exploring new CP opportunity with Mycredit with a potential yield of at least 15.00%.</td>
+                            <td class="status-cell"><span class="action-status status-pending"></span></td>
+                        </tr>
+                        <tr>
+                            <td class="portfolio-name">Emenem</td>
+                            <td class="return-warning">16.80%</td>
+                            <td>17.00%</td>
+                            <td>The portfolio is optimally allocated.</td>
+                            <td class="status-cell"><span class="action-status status-complete"></span></td>
+                        </tr>
+                        <tr>
+                            <td class="portfolio-name">Africa Re</td>
+                            <td class="return-positive">22.54%</td>
+                            <td>16.00%</td>
+                            <td>The portfolio is optimally allocated.</td>
+                            <td class="status-cell"><span class="action-status status-complete"></span></td>
+                        </tr>
+                        <tr>
+                            <td class="portfolio-name">Asegai</td>
+                            <td class="return-positive">16.21%</td>
+                            <td>16.00%</td>
+                            <td>Conversation with Finance to swap the Stanbic and Family USD calls at 3.8% to KES calls at 8.00% (KES 5.2m quantum, 3.5% of the portfolio, 0.1% delta to the portfolio impact).</td>
+                            <td class="status-cell"><span class="action-status status-pending"></span></td>
+                        </tr>
+                        <tr>
+                            <td class="portfolio-name">Fidelity Insurance</td>
+                            <td class="return-warning">14.77%</td>
+                            <td>16.00%</td>
+                            <td>Allocate the deposits from yield of 8.50% to Treasury bonds of at least 13.00%.</td>
+                            <td class="status-cell"><span class="action-status status-pending"></span></td>
+                        </tr>
+                        <tr>
+                            <td class="portfolio-name">Fidelity Fixed Income</td>
+                            <td class="return-positive">23.83%</td>
+                            <td>16.00%</td>
+                            <td>Availing KES 40 mn for purchase of discounted Equities from available call deposits.</td>
+                            <td class="status-cell"><span class="action-status status-pending"></span></td>
+                        </tr>
+                        <tr>
+                            <td class="portfolio-name">Axum Earth Kenya</td>
+                            <td class="return-negative">7.24%</td>
+                            <td>16.00%</td>
+                            <td>No action necessary. Portfolio has approx. USD 5,400 which is in FIF USD.</td>
+                            <td class="status-cell"><span class="action-status status-complete"></span></td>
+                        </tr>
+                        <tr>
+                            <td class="portfolio-name">Wanafunzi</td>
+                            <td class="return-negative">11.36%</td>
+                            <td>16.00%</td>
+                            <td>The portfolio is well allocated.</td>
+                            <td class="status-cell"><span class="action-status status-complete"></span></td>
+                        </tr>
+                        <tr>
+                            <td class="portfolio-name">NSE</td>
+                            <td class="return-positive">22.08%</td>
+                            <td>16.00%</td>
+                            <td>Optimize deposit allocation by negotiating for higher yield to at least 11% from 8%.</td>
+                            <td class="status-cell"><span class="action-status status-pending"></span></td>
+                        </tr>
+                        <tr>
+                            <td class="portfolio-name">Nabo Save Premier</td>
+                            <td class="return-positive">19.09%</td>
+                            <td>16.00%</td>
+                            <td>Switch 20m in calls at an average of 7.6% to the bond market. Assuming a 12.9% yield, we can achieve a delta of 0.1%, pushing the return from 15.8% to 15.9% with this switch alone.</td>
+                            <td class="status-cell"><span class="action-status status-pending"></span></td>
+                        </tr>
+                        <tr>
+                            <td class="portfolio-name">Nabo Save Platinum</td>
+                            <td class="return-positive">18.38%</td>
+                            <td>16.00%</td>
+                            <td>Optimize deposit allocation by negotiating for higher yield to at least 11% from 8%. Review the FMA to allow more government securities.</td>
+                            <td class="status-cell"><span class="action-status status-pending"></span></td>
+                        </tr>
+                        <tr>
+                            <td class="portfolio-name">MSP 1</td>
+                            <td class="return-positive">22.73%</td>
+                            <td>18.00%</td>
+                            <td>Optimize deposit allocation by negotiating for higher yield to at least 11% from 8%.</td>
+                            <td class="status-cell"><span class="action-status status-pending"></span></td>
+                        </tr>
+                        <tr>
+                            <td class="portfolio-name">MSP 2</td>
+                            <td class="return-positive">21.03%</td>
+                            <td>18.00%</td>
+                            <td>Bond purchase as well - 12.9% yield for a delta of 0.01% for MSP 2.</td>
+                            <td class="status-cell"><span class="action-status status-pending"></span></td>
+                        </tr>
+                        <tr>
+                            <td class="portfolio-name">Kayshaw</td>
+                            <td class="return-negative">14.87%</td>
+                            <td>17.00%</td>
+                            <td>Allocation of available call deposits to NIF and Fixed deposits. Have conversation with client on updating the FMA.</td>
+                            <td class="status-cell"><span class="action-status status-pending"></span></td>
+                        </tr>
+                        <tr>
+                            <td class="portfolio-name">Kirubi</td>
+                            <td class="return-negative">4.03%</td>
+                            <td>17.00%</td>
+                            <td>Optimize allocation of 16% of the portfolio in USD by allocating to USD FIF.</td>
+                            <td class="status-cell"><span class="action-status status-pending"></span></td>
+                        </tr>
+                        <tr>
+                            <td class="portfolio-name">Pius & Joyce</td>
+                            <td class="return-warning">16.95%</td>
+                            <td>17.00%</td>
+                            <td>Optimize deposit rates by reallocating to KES MMF.</td>
+                            <td class="status-cell"><span class="action-status status-pending"></span></td>
+                        </tr>
+                        <tr>
+                            <td class="portfolio-name">Edwin Macharia</td>
+                            <td class="return-negative">11.11%</td>
+                            <td>17.00%</td>
+                            <td>Explore option to invest in USD Commercial paper and US stocks as per New IPS shared.</td>
+                            <td class="status-cell"><span class="action-status status-pending"></span></td>
+                        </tr>
+                        <tr>
+                            <td class="portfolio-name">John & Joyce</td>
+                            <td class="return-negative">14.33%</td>
+                            <td>17.00%</td>
+                            <td>The portfolio is well allocated.</td>
+                            <td class="status-cell"><span class="action-status status-complete"></span></td>
+                        </tr>
+                        <tr>
+                            <td class="portfolio-name">Jeremiah Kung'u</td>
+                            <td class="return-negative">13.63%</td>
+                            <td>17.00%</td>
+                            <td>The portfolio is optimally allocated, the amounts in mutual funds are to meet the clients stipulated liquidity requirements in absolute amounts.</td>
+                            <td class="status-cell"><span class="action-status status-complete"></span></td>
+                        </tr>
+                        <tr>
+                            <td class="portfolio-name">Emmaculate Cheptoo</td>
+                            <td class="return-warning">15.97%</td>
+                            <td>17.00%</td>
+                            <td>Deposit allocation optimized. No further action necessary at this point.</td>
+                            <td class="status-cell"><span class="action-status status-complete"></span></td>
+                        </tr>
+                        <tr>
+                            <td class="portfolio-name">TKC</td>
+                            <td class="return-warning">15.50%</td>
+                            <td>16.00%</td>
+                            <td>Allocate the money in fixed deposits in higher yielding opportunities, possibly the Ugandan bonds given they have a provision of Local sovreign bonds with an IPS limit of 10%.</td>
+                            <td class="status-cell"><span class="action-status status-pending"></span></td>
+                        </tr>
+                         <tr>
+                            <td class="portfolio-name">Lucy Njeri</td>
+                            <td class="return-positive">18.73%</td>
+                            <td>17.00%</td>
+                            <td>The portfolio is well allocated.</td>
+                            <td class="status-cell"><span class="action-status status-complete"></span></td>
+                        </tr>
+                        <tr>
+                            <td class="portfolio-name">Rosemary Kiarie</td>
+                            <td class="return-positive">28.97%</td>
+                            <td>17.00%</td>
+                            <td>The portfolio is optimally allocated, the client is heavily inclined to investing in IFBs.</td>
+                            <td class="status-cell"><span class="action-status status-complete"></span></td>
+                        </tr>
+                        <tr>
+                            <td class="portfolio-name">Catherine Mumbi</td>
+                            <td class="return-negative">14.76%</td>
+                            <td>17.00%</td>
+                            <td>Discussions ongoing with the RM especially on IPS limits and client needs. Will update.</td>
+                            <td class="status-cell"><span class="action-status status-pending"></span></td>
+                        </tr>
+                        <tr>
+                            <td class="portfolio-name">Joyce & Isaac</td>
+                            <td class="return-negative">14.78%</td>
+                            <td>17.00%</td>
+                            <td>Review FMA and IPS allocations for the client.</td>
+                            <td class="status-cell"><span class="action-status status-pending"></span></td>
+                        </tr>
+                        <tr>
+                            <td class="portfolio-name">Nancy Wanjiku</td>
+                            <td class="return-warning">15.11%</td>
+                            <td>17.00%</td>
+                            <td>Portfolio is optimally allocated based on the clients liquidity requirements.</td>
+                            <td class="status-cell"><span class="action-status status-complete"></span></td>
+                        </tr>
+                         <tr>
+                            <td class="portfolio-name">Charles Kare</td>
+                            <td class="return-negative">14.88%</td>
+                            <td>17.00%</td>
+                            <td>There is a return drag from the lean to MMFKES. Ongoing discussion on 20% equities allocation.</td>
+                            <td class="status-cell"><span class="action-status status-pending"></span></td>
+                        </tr>
+                        <tr>
+                            <td class="portfolio-name">Julius & Grace</td>
+                            <td class="return-positive">20.86%</td>
+                            <td>17.00%</td>
+                            <td>The portfolio is optimally allocated.</td>
+                            <td class="status-cell"><span class="action-status status-complete"></span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Market Developments -->
+    <section class="section fade-in" id="markets">
+        <h2 class="section-title">Market Developments</h2>
+        
+        <div class="market-grid">
+            <div class="market-card">
+                <h3>Global Market Outlook</h3>
+                <p>
+                    Federal Reserve policy expectations dominate sentiment, with markets pricing in an <span class="key-stat">84-85% probability</span> of a 25-basis point cut in September. However, September is historically the weakest month for equities, creating a mixed backdrop.
+                    <br><br>
+                    China's private manufacturing PMI surprisingly surged to <span class="key-stat">50.5</span>, lifting tech stocks like Alibaba by <span class="key-stat">18%</span>. This contrasts with official data showing a fifth consecutive month of contraction and a <span class="key-stat">1.8%</span> drop in the Nikkei due to US chip restrictions.
+                    <br><br>
+                    Energy markets face structural oversupply, with the IEA forecasting a <span class="key-stat">2 million barrel per day</span> surplus in Q4 2025. Europe's <span class="key-stat">$750 billion</span> energy deal with the US to reduce Russian dependence is reshaping global supply chains, favoring lower oil prices long-term despite short-term geopolitical volatility.
+                </p>
+                <div class="recommendations">
+                    <h4>Recommended Actions:</h4>
+                    <ul>
+                        <li>Position defensively in Treasury bonds (TLT) and utility stocks (XLU).</li>
+                        <li>Target selective Chinese tech exposure (BABA, BIDU) while avoiding broader Asian semiconductor plays.</li>
+                        <li>Take profits on energy positions and consider shorting oil futures (CL, BZ) or energy ETFs (XLE).</li>
+                        <li>Position in US energy infrastructure beneficiaries like Cheniere Energy (LNG).</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="market-card">
+                <h3>Africa Market Outlook</h3>
+                <p>
+                    China's strategic expansion into African markets continues, with Baoshan Iron & Steel pursuing investments across the continent. This comes as China faces anti-dumping duties elsewhere.
+                    <br><br>
+                    Trade tensions are creating operational challenges, with South Africa's state-owned postal company halting parcel deliveries to the US indefinitely after President Trump revoked duty-free access.
+                    <br><br>
+                    Egypt demonstrates resilience with GDP growth accelerating to <span class="key-stat">4.5%</span>, driven by IMF-linked reforms. Despite losing <span class="key-stat">$2.99 billion</span> in Suez Canal revenues due to Red Sea disruptions, the country secured <span class="key-stat">$8 billion</span> in IMF financing and <span class="key-stat">$24 billion</span> in UAE investment.
+                </p>
+                <div class="recommendations">
+                    <h4>Recommended Actions:</h4>
+                    <ul>
+                        <li>Monitor Chinese steel sector investments for infrastructure opportunities across North Africa.</li>
+                        <li>Assess supply chain impacts from postal service disruptions on African trade.</li>
+                        <li>Consider Egyptian infrastructure and manufacturing exposure given strong GDP growth.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="market-card">
+                <h3>Kenya Market Outlook</h3>
+                <p>
+                    Kenya's inflation rose to <span class="key-stat">4.5% year-on-year</span> in August, driven by higher food and transport costs. However, the central bank maintains room for monetary easing, having cut its benchmark rate to <span class="key-stat">9.50%</span> in August.
+                    <br><br>
+                    Fiscal dynamics are concerning, with domestic borrowing surging to <span class="key-stat">Sh854.5 billion</span>, 3.24 times the initial target, effectively crowding out private sector credit. This compensated for shortfalls in external financing after Kenya missed key IMF funding.
+                    <br><br>
+                    Trade performance deteriorated, with export earnings dropping <span class="key-stat">3.06%</span> in H1 2025, breaking a five-year growth streak. A <span class="key-stat">12.05%</span> decline in tea exports was the primary cause, though coffee earnings surged <span class="key-stat">83.68%</span>.
+                </p>
+                <div class="recommendations">
+                    <h4>Recommended Actions:</h4>
+                    <ul>
+                        <li>Monitor CBK rate decisions for further cuts supporting the bond market.</li>
+                        <li>Consider selective exposure to the coffee sector while avoiding tea-dependent investments.</li>
+                        <li>Evaluate the Kenya Pipeline Company IPO as a major privatization opportunity.</li>
+                        <li>Position for infrastructure bond opportunities as the government seeks to clear pending bills.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Events Timeline -->
+    <section class="section fade-in" id="events">
+        <h2 class="section-title">Key Events to Monitor</h2>
+        
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-title">September 2025</div>
+                <ul>
+                    <li><b>Sep 4-10:</b> Intra-African Trade Fair (IATF 2025) in Algeria.</li>
+                    <li><b>Sep 16:</b> Malawi General Election.</li>
+                    <li><b>Sep 21-22:</b> Global Africa Business Initiative (GABI) in New York.</li>
+                </ul>
+            </div>
+            
+            <div class="timeline-item">
+                <div class="timeline-title">October 2025</div>
+                <ul>
+                    <li><b>Oct 12:</b> Presidential Elections in Cameroon & Ivory Coast.</li>
+                    <li><b>Oct 29:</b> Tanzania General Election.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="tel:+254709902700">Call Us: 0709 902 700</a>
+                <a href="mailto:invest@nabocapital.com">Email: invest@nabocapital.com</a>
+                <a href="https://www.google.com/maps/search/?api=1&query=International+House+Mama+Ngina+Street+Nairobi" target="_blank" rel="noopener noreferrer">5th Floor, International House, Mama Ngina Street</a>
+                <a href="#">P.O. Box 10518 - 00100 Nairobi, Kenya</a>
+            </div>
+            <p style="color: #a8afc7; margin-top: 2rem;">
+                Regulated by The Capital Markets Authority<br>
+                Copyright &copy; 2025 Nabo Capital Limited
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // Remove loader after page loads
+        window.addEventListener('load', function() {
+            setTimeout(function() {
+                const loader = document.getElementById('loader');
+                if(loader) {
+                    loader.style.opacity = '0';
+                    setTimeout(function() {
+                        loader.style.display = 'none';
+                    }, 500);
+                }
+            }, 500);
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                const target = document.querySelector(targetId);
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Fade in animations on scroll
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver(function(entries, observer) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
